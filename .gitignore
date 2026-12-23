@@ -1,0 +1,20 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor & Cache
+.vscode/
+.idea/
+.pytest_cache/
+
+# Runtime SQLite & User Uploads (dibuat otomatis saat aplikasi berjalan)
+backend/data/*.db*
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# Secrets & Logs
+.env
+*.log

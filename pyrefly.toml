@@ -1,0 +1,4 @@
+# Konfigurasi Pyrefly untuk editor agar menemukan interpreter Python 3.11 & root proyek
+python-interpreter-path = "C:/Users/ASUS/AppData/Local/Programs/Python/Python311/python.exe"
+search-path = ["."]
+project-includes = ["backend", "tests", "run.py"]

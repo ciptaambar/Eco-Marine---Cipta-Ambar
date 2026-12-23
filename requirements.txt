@@ -1,0 +1,8 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+numpy>=1.26.0
+python-multipart>=0.0.9
+
+# Opsional (untuk dekode JPEG/WebP langsung via API non-browser dan model YOLOv8n ONNX):
+# pillow>=10.0.0
+# onnxruntime>=1.17.0
